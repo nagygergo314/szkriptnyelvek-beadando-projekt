@@ -1,12 +1,12 @@
 import random
-from ng_card import Card
+from ng_card import NG_Card
 
 
 def create_cards():
     values = list("ABCDEFGH") * 2
     random.shuffle(values)
 
-    return [Card(value) for value in values]
+    return [NG_Card(value) for value in values]
 
 
 def check_match(card1, card2):
